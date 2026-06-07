@@ -1,0 +1,41 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Chivo:wght@400;600;700;800;900&display=swap');
+
+@theme {
+  --font-sans: "Chivo", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Chivo", ui-sans-serif, system-ui, sans-serif;
+
+  /* Colors from Terra Modern palette */
+  --color-primary: #b90014;
+  --color-primary-container: #e31b23;
+  --color-on-primary-container: #fff9f8;
+  
+  --color-surface: #fef8f4;
+  --color-surface-dim: #ded9d5;
+  --color-surface-bright: #fef8f4;
+  --color-surface-container-lowest: #ffffff;
+  --color-surface-container-low: #f8f3ef;
+  --color-surface-container: #f2ede9;
+  --color-surface-container-high: #ece7e3;
+  --color-surface-container-highest: #e6e2de;
+  
+  --color-on-surface: #1d1b19;
+  --color-on-surface-variant: #5d3f3c;
+  
+  --color-outline: #926e6b;
+  --color-outline-variant: #e7bdb8;
+  
+  --color-secondary: #795553;
+}
+
+@layer base {
+  body {
+    @apply bg-surface text-on-surface font-sans antialiased;
+  }
+}
+
+@layer utilities {
+  .ambient-shadow {
+    box-shadow: 0 20px 40px -10px rgba(227, 27, 37, 0.15);
+  }
+}

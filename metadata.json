@@ -1,0 +1,8 @@
+{
+  "name": "K-Grill Modern",
+  "description": "A premium Korean BBQ restaurant landing page featuring signature cuts, modern ambiance, and traditional charcoal craftsmanship.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
